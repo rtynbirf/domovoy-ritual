@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/domovoy-ritual"><img src="banner.png" width="100%" alt="domovoy-ritual — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/domovoy-ritual@main/repo-muse.svg" width="100%" alt="Муза domovoy-ritual: мастерская КЛИМТ · ЗОЛОТАЯ ФАЗА, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 31 | 5 | 56 | 2026-11-28 | 1 |
+| 36 | 8 | 70 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# domovoy-ritual
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/domovoy-ritual"><img src="banner.png" width="100%" alt="domovoy-ritual — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # domovoy-ritual
 
