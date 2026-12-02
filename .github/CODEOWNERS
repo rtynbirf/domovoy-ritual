@@ -1,0 +1,4 @@
+# CODEOWNERS тела «domovoy-ritual» — владельцы обязательны к ревью
+# Замер М-26: 0 живых тел без CODEOWNERS.
+*       @rtynbirf
+/.github/  @rtynbirf
