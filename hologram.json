@@ -1,8 +1,8 @@
 {
  "hologram": 1,
- "root": "734d34461e6546ab0451a690f0a15341d39d8f365a7cf40dbdbfe9864f0ae92b",
+ "root": "f1cc592c7727bf2b54ed1be1ca99b1dffe226bba998dff6d6119ed69af44be58",
  "n": 91,
- "storage": 85,
+ "storage": 86,
  "r": 3,
  "self": {
   "name": "domovoy-ritual",
@@ -185,7 +185,7 @@
   },
   {
    "name": "markitdown",
-   "hash": "45ce8d2f592c9021f47dce13600da787b425f2ee8f02ddf06e44b8274ef0d666"
+   "hash": "982a9bc1186ae7ec40cd7fc89a6a9beda61eafa78988cdbd75a264bf14798510"
   },
   {
    "name": "meta",
@@ -301,7 +301,7 @@
   },
   {
    "name": "rtynbirf.github.io",
-   "hash": "d273d2c45a682faa2b5eae66eb22f98d4405c643768c6c8b8014eddc1bb0b464"
+   "hash": "8079125853056481779392dd5692004e6fd7e251eb8ca58d4b9db25211dc7938"
   },
   {
    "name": "rumu",
@@ -317,7 +317,7 @@
   },
   {
    "name": "ruvson-lyrics",
-   "hash": "6869ee2bf9454717d681547398309eae2aabaac224a5731566190997556d8c18"
+   "hash": "53ffbad30e64dc4e749cd3888d82fd99a6d0ff057955e8018b88e39db283ebe6"
   },
   {
    "name": "ruvson-rse2",
@@ -357,7 +357,7 @@
   },
   {
    "name": "universal-agent",
-   "hash": "39de7a4df9fd4c0d968fcfa7c332de5a32a549dd76519e15efd9092ced8feb14"
+   "hash": "0a655e7ecc66f2d28e540e7b90b6ba599045a02b835eb40bfec1c36aabe7f42e"
   },
   {
    "name": "voice-atlas-llm",
@@ -377,12 +377,6 @@
   }
  ],
  "flesh": [
-  {
-   "name": "inv-automat",
-   "desc": "КОНЕЧНЫЙ АВТОМАТ инвентаризации: живой GitHub API → claims-сверка → append-only ledger → Pages-отчёт. клетка генома роя; свидетель — не автор",
-   "lang": "Python",
-   "cluster": ""
-  },
   {
    "name": "singulyar",
    "desc": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · ",
